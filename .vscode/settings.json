@@ -1,0 +1,12 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "cSpell.words": [
+        "authcredentials",
+        "Estevão",
+        "Esteves",
+        "hiddentoast",
+        "MMKV",
+        "Pressable"
+    ],
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
